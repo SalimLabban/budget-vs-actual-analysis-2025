@@ -11,7 +11,10 @@ R&D Payroll was the largest operating expense overrun. Operating expenses exceed
 
 R&D Payroll and R&D Software exceeded their monthly budgets by at least 5% in all 12 months. Marketing Travel crossed the same threshold in 10 months. R&D Payroll had its largest monthly dollar gap in September.
 
-Exploratory analysis
+Exploratory analysis 
+![Distribution of 2025 budget variances](Figure_2.png)
+
+![R&D Payroll monthly budget vs. actual](Figure_1.png)
 
 Across 420 monthly department–account records, the median variance was $382.20 and the mean was $1,088.56. Most dollar gaps clustered near zero, with a longer tail on the positive side. Budget and Actual had a Pearson correlation of 0.999. Records with larger budgets generally had larger actual amounts, while the variance analysis measured the gaps between them.
 
