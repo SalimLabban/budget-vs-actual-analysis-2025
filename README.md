@@ -29,9 +29,7 @@ Tableau: Built an interactive dashboard and a three-point story covering the pro
 
 Reproduce the analysis
 
-Download the source CSV from Jamie Christian’s simulated FP&A case study. Save it beside Budget.py as fpa_budget_actual_enriched.csv. From that folder, run:
+The repository includes fpa_budget_actual_enriched.csv. Keep it in the same folder as Budget.py. Open a terminal in that folder and run:
 
 python -m pip install pandas numpy seaborn matplotlib
 python Budget.py
-
-The script exports budget_actual_cleaned.csv, the source used in Excel and Tableau.
